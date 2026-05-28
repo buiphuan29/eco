@@ -1,0 +1,8 @@
+{
+  "name": "Trò Chơi Sinh Tồn \u0026 Xây Dựng Căn Cứ",
+  "description": "Tựa game sinh tồn thế giới mở kết hợp xây dựng căn cứ, chế tạo vật phẩm phức tạp, hệ thống thời tiết động, cốt truyện rẽ nhánh và bảng quản lý nhiệm vụ (Workspace) giúp xuất báo cáo PDF/CSV tiện dụng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
